@@ -1,0 +1,13 @@
+name = "Material Rule Compiler"
+filename = "zmatcomp-1.1.4+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vnpqfrJN/versions/leHh7bGQ/zmatcomp-1.1.4%2B26.3.jar"
+hash-format = "sha512"
+hash = "c8b1491268f1919cc511cbe99490113d736879679a70a2ddaa4d78ab5a47cca89963d87654624c12f10bebe34f4379bb3ac0d766d79399f1d57ba19fe2701f04"
+
+[update]
+[update.modrinth]
+mod-id = "vnpqfrJN"
+version = "leHh7bGQ"

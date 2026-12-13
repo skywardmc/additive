@@ -1,0 +1,13 @@
+name = "LambdaBetterGrass"
+filename = "lambdabettergrass-2.10.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/2Uev7LdA/versions/Tdd4DDmq/lambdabettergrass-2.10.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "0d72e059dcda1081ac37f54893ec61343d17a3acca59403347a466270ab0f912121b9ee00400d8475573d7eb518de5c582c309fe078ca2f4039b34d9202271ad"
+
+[update]
+[update.modrinth]
+mod-id = "2Uev7LdA"
+version = "Tdd4DDmq"

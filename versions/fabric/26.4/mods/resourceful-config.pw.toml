@@ -1,0 +1,13 @@
+name = "Resourceful Config"
+filename = "ResourcefulConfig-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M1953qlQ/versions/wgWQV1e7/ResourcefulConfig-7.0.0.jar"
+hash-format = "sha512"
+hash = "99ae7df96c9a9822d3193a35b953500c7be05329c9646671ef3a2c5d31a16aead680231600c628ef464d6dd8dd89f18cc90956f7dd318f638b2c8aafdf6ef466"
+
+[update]
+[update.modrinth]
+mod-id = "M1953qlQ"
+version = "wgWQV1e7"

@@ -1,0 +1,13 @@
+name = "Krypton"
+filename = "krypton-0.3.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/fQEb0iXm/versions/2nI9XGAq/krypton-0.3.3.jar"
+hash-format = "sha512"
+hash = "bc716c934419c7aef55d5d421332cfa7714f371d56ccbf99924f7448e2c2948d43c959e2eb4fb76d4f1adea3e6838e46090f2ef0d5e32af7fddce16b8359c45f"
+
+[update]
+[update.modrinth]
+mod-id = "fQEb0iXm"
+version = "2nI9XGAq"

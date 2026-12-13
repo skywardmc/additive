@@ -1,0 +1,13 @@
+name = "Fast Surface"
+filename = "zfastsurface-1.0.1+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FRSaEVFk/versions/dsajJ1G9/zfastsurface-1.0.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "7fe49359ceb93a01f082d6338562f423e3ab7db7a198803a7d7dea30acd4b570ea8e1cf558298f20e9887052638753f23dde3bbe6cf755e519cd0c1854842a19"
+
+[update]
+[update.modrinth]
+mod-id = "FRSaEVFk"
+version = "dsajJ1G9"

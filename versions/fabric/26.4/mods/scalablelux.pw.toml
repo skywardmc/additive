@@ -1,0 +1,13 @@
+name = "ScalableLux"
+filename = "ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ps1zyz6x/versions/819FoL1q/ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar"
+hash-format = "sha512"
+hash = "7fab90bbb9a0e9b7a68ecf239e727b36b9f205287be85f788462ebd173d1e7c76cc4c09a0989609b03a40fe42ddad3b766b52af2f4ac08f4565ef075e1e6cc02"
+
+[update]
+[update.modrinth]
+mod-id = "Ps1zyz6x"
+version = "819FoL1q"
