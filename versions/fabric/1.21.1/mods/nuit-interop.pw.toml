@@ -1,13 +1,13 @@
 name = "Nuit Interop (formerly FabricSkyBoxes Interop)"
-filename = "nuit-interop-fabric-1.0.0-beta.5+mc1.21.1.jar"
+filename = "nuit-interop-fabric-1.0.0+mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/HpdHOPOp/versions/VNPShzhU/nuit-interop-fabric-1.0.0-beta.5%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/HpdHOPOp/versions/U39gRi3A/nuit-interop-fabric-1.0.0%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "325b7ef0f8b4e25cfd4cb8d741f9d2df2d4ea8898d0ddb092f6e87bb4e9f2f4821d30810d5d63cde35d9568d27a2dfa4ace917df9cfa93f9e553ca6a9222b074"
+hash = "9cde4c98fe864779e86d3e7ddfa440412eece47bc7e11985a25851f9b038ed39acc58f26229adc4dd3bef93323a5a808a1a89d54048afb3f51c9c1d4f1717222"
 
 [update]
 [update.modrinth]
 mod-id = "HpdHOPOp"
-version = "VNPShzhU"
+version = "U39gRi3A"

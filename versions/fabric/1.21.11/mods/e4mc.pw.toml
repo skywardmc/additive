@@ -1,13 +1,13 @@
 name = "e4mc"
-filename = "e4mc-fabric-6.2.2.jar"
+filename = "e4mc-fabric-6.2.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/qANg5Jrr/versions/OM4AKaJQ/e4mc-fabric-6.2.2.jar"
+url = "https://cdn.modrinth.com/data/qANg5Jrr/versions/8wsUJ306/e4mc-fabric-6.2.3.jar"
 hash-format = "sha512"
-hash = "4adf4be2639923b57ace261659772c2cbf8321f419d6d37d7b48e1efa6f21b6067d5e9e404f076220f44c85ca64bf0c5b143f4c24eec2e07d216822305a52c7d"
+hash = "de52773df77c5653500b139781173386e4e779bcfae79a91c93e4c3cd31ba412c3b1110360701efa6433733a6f6cf7738c11cbdafc88fccad786ef7412eabf1a"
 
 [update]
 [update.modrinth]
 mod-id = "qANg5Jrr"
-version = "OM4AKaJQ"
+version = "8wsUJ306"

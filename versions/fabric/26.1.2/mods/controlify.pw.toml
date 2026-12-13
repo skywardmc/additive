@@ -1,13 +1,13 @@
 name = "Controlify (Controller support)"
-filename = "controlify-3.5.3+mc26.1-universal.jar"
+filename = "controlify-4.1.0+mc26.1.2-universal.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DOUdJVEm/versions/CCtUQSV4/controlify-3.5.3%2Bmc26.1-universal.jar"
+url = "https://cdn.modrinth.com/data/DOUdJVEm/versions/SCWZM65N/controlify-4.1.0%2Bmc26.1.2-universal.jar"
 hash-format = "sha512"
-hash = "c2e7710a25a0d7a2a12c808b34b744e14f10dfb68843d63d35861484266dc25ab6972cf0755d630badf7d3241c286ccf77260a9c5fca0de27942b490b7f140b3"
+hash = "ccc49e933a12a44835c2c2edb1a3688c74c1550946256c0ad1ab507f9d72255dee2b06a95bc3e5971b098a5ce58e41c48402fdbbb3227c5a63e01ad09accbe47"
 
 [update]
 [update.modrinth]
 mod-id = "DOUdJVEm"
-version = "CCtUQSV4"
+version = "SCWZM65N"
