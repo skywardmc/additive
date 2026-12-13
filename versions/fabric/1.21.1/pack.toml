@@ -1,15 +1,15 @@
 name = "Additive"
 author = "SkywardMC"
-version = "26.5.1+mc1.21.1.fabric"
+version = "26.6.0+mc1.21.1.fabric"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a5c61e23e6f708daaafa0860e56ced58924b4f921af08aac7560f9126eaebde3"
+hash = "03af726e18183fe40fea49c66e91caafbe0373afd3617b0aca8eb03b964a8e3c"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "1.21.1"
 
 [options]

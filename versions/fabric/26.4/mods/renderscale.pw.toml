@@ -1,0 +1,13 @@
+name = "RenderScale"
+filename = "renderscale-2.0.0-beta.2-fabric+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Va8PJBFX/versions/DvdpYMTE/renderscale-2.0.0-beta.2-fabric%2B26.4.jar"
+hash-format = "sha512"
+hash = "2cb7e517c62d694671fd88ea582616af98df7e8f7e692f8fe04ef979be4925e250e2d6f6191d3a3263ab68e05906ce13caed32d0e7a46324eeac2b7a2841f924"
+
+[update]
+[update.modrinth]
+mod-id = "Va8PJBFX"
+version = "DvdpYMTE"

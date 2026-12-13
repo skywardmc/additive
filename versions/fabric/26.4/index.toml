@@ -1,0 +1,314 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/isxander-main-menu-credits.json"
+hash = "4832f92af82aade58f3895e03c2b142d0e0f3bc5db179b0d74d5da2382278610"
+
+[[files]]
+file = "config/modpack_defaults/config/cape-provider/config.json"
+hash = "0b68c2c3d3c6bb9e16d317f56f7a0e75042af242636dee9bf9f9fb5cd9b8224e"
+
+[[files]]
+file = "config/modpack_defaults/config/citresewn.json"
+hash = "080ec08b7754723a3fa7c45cc0c37f251cc69ff5a07c06bb0f9cb40596373bbe"
+
+[[files]]
+file = "config/modpack_defaults/config/controlify.json"
+hash = "4ecbd7b9f073f3f8d66d530af6cf1a23555650c433beb3815a5d2fe9c55218fb"
+
+[[files]]
+file = "config/modpack_defaults/config/crash_assistant/config.toml"
+hash = "8f422c3e4c8b45e7a5de9895043b30d61ecac117991c8f521fcf7d6d8062a5d0"
+
+[[files]]
+file = "config/modpack_defaults/config/dynamic_fps.json"
+hash = "fca3b803240f9a7057fd8f46f1884e70e81a56c363b1bb787cf12d140c3fed90"
+
+[[files]]
+file = "config/modpack_defaults/config/fastquit.toml"
+hash = "4c7872ece540160831d0c17e505336ffa2fba0748f3f32f137af1958272e200c"
+
+[[files]]
+file = "config/modpack_defaults/config/ferritecore.mixin.properties"
+hash = "3817e94107bb1c7358beebb80b1810e822de38be430f855cf14828c38018e8e2"
+
+[[files]]
+file = "config/modpack_defaults/config/iris.properties"
+hash = "c951505f545e9d7f57ba66201609eac1792469e22fa13efcade818fc8b61cbe2"
+
+[[files]]
+file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
+hash = "4832f92af82aade58f3895e03c2b142d0e0f3bc5db179b0d74d5da2382278610"
+
+[[files]]
+file = "config/modpack_defaults/config/lambdabettergrass.toml"
+hash = "cbda9db36a2ecc4de61d8efa9701cc59aded9b8d910d50391f7cffe4f628addb"
+
+[[files]]
+file = "config/modpack_defaults/config/modernfix-mixins.properties"
+hash = "315f6bbb6ae9caa6f4e8e14de2099596a855779840bef0ea17595217e0bd317b"
+
+[[files]]
+file = "config/modpack_defaults/config/modmenu.json"
+hash = "ee8d1a6f11ea009f37abba6325d97766910e1786b0de848aa307771d8a87ed72"
+
+[[files]]
+file = "config/modpack_defaults/config/puzzle.json"
+hash = "481193336b67c5a9a82beec77880556f3b92fd792cd8ea4414a904dd66acd733"
+
+[[files]]
+file = "config/modpack_defaults/config/vmp.properties"
+hash = "244a5a217b4604782a66736cae23717c7871acd0e2bbd51dc2b28e4b642885f2"
+
+[[files]]
+file = "config/modpack_defaults/config/world-host.json5"
+hash = "c602ad2f5d370579a6f530355b2c60852fbbbfa6c230ebb568cbf79ec290e76b"
+
+[[files]]
+file = "config/modpack_defaults/options.txt"
+hash = "5f7a76da45c11e03698f375bd3612d57a729a09f604f21d8bc647d069eaf0c7f"
+
+[[files]]
+file = "mods/adaptive-tooltips.pw.toml"
+hash = "89f0115292cea4e95b21b199add36d0fcac7829049bd9e0c55df5755b8551582"
+metafile = true
+
+[[files]]
+file = "mods/animaticarefabricated.pw.toml"
+hash = "e6f1fcbdcbe4da5a0b73e93b40d6a7417e075090d20a377d70b290dde2193d78"
+metafile = true
+
+[[files]]
+file = "mods/asynclogger.pw.toml"
+hash = "79fc07f08a2f2defd5a410910259467ba9cf824c4d564b043df12cdfdea80474"
+metafile = true
+
+[[files]]
+file = "mods/better-block-entities.pw.toml"
+hash = "e1bb88d0a0f49a4c1c0b2f89863de7653e86b2c629034819e829c25856aac269"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "bd00203527ba6b9da75423e11ad78566989b6ef910791946973df8ddb3f594dd"
+metafile = true
+
+[[files]]
+file = "mods/cape-provider.pw.toml"
+hash = "b035518349a988ad49bb4b739ee69cc2437162feb16bf37fb7d8d853a7008258"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
+metafile = true
+
+[[files]]
+file = "mods/configmanager.pw.toml"
+hash = "df1807bea9c6c487b6c4d28801a7e29ff16d9b9c98f1029e3b9a2199628b7e79"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
+metafile = true
+
+[[files]]
+file = "mods/controlify.pw.toml"
+hash = "5845243301c5df13ea83edc7e2cbdbd96ebaaf8ff4831252a516d537a8274458"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "8ac7b2815f28ad02d39dd41c0e93a1664e883ecbd6dc959f4b1e20fc12be0c83"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "3461a95532ba09ce3c15fad9980b2aadc47d2ccb52eb29caa304295053f698eb"
+metafile = true
+
+[[files]]
+file = "mods/cull-fewer-leaves.pw.toml"
+hash = "3e1b5ba96b47c57dc2680da0fb42f86bc19b829e9337c1b3e9006902aca0f4c5"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "15b6d751bf0445f2bc104c7bbb109e6d85c556374ee185f06aec7cef053505be"
+metafile = true
+
+[[files]]
+file = "mods/esf.pw.toml"
+hash = "7a212ce2d7ccf6b1dd39f013471ab412563d74419795dba7b017779fb31f2eec"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/fastserverpings.pw.toml"
+hash = "2f9699d20820f56c69d9950e65f6d4b8939b6e1a05926732b983afd0967b89bb"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "63e9a871aec39c4be75d00325936d68be93b9feb65466f5592704ea6c9422459"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "b347d33f8862defad81f15b01f394a22a9be07b58fa17589919e7f22f6cd0953"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "0677795c1c3130cf8d9198c399d950d6d354f9bf439048f2ade7b2ab955c3569"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "4efd632db7bbbd11fe5b2f282adf484eb3290ebe1d2304f9674ed555688db9c4"
+metafile = true
+
+[[files]]
+file = "mods/lambdabettergrass.pw.toml"
+hash = "a6325c6886d960f20628aee945b6d22c75064e2d9a5aa1aff5067aa3fa9341f1"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "9d917eb1f34ae0f6d3209010031e6a105139bbe9168da9133f3513752b558126"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
+metafile = true
+
+[[files]]
+file = "mods/main-menu-credits.pw.toml"
+hash = "15f3c33b7285118a6e49b1e000794ce45a758f8bd96fee0197cf7ebe2edfb4d4"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "ab92f67f7856b449b003113775d0a20a0034878de506c0953689eebe1582926d"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "57ccd76901585269c8ba772076bb15a4422c21d612d6104e512b476e98191ca0"
+metafile = true
+
+[[files]]
+file = "mods/quick-pack.pw.toml"
+hash = "10ff267b1d05c62907b83f8a4f18a60240558fabc236db2f5631cacd7de47712"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "0f889d3ab2f715b91b95bc03639c4981f134060335b5b91bad48f2367f394af8"
+metafile = true
+
+[[files]]
+file = "mods/renderscale.pw.toml"
+hash = "bf8897525d83c78e2e9fb39de81ecf0c8fc53cfbb448621359108eae8b0b8a6d"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "51e0c6c373e17341c6c83a4e16967d2dc424cb40975a921e2a3b327f592a3562"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "9ab74390b3d9cb706489afab06421fbf88c77f6796abb2799052e6229eb2eff1"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "0c0c34943f15333c4b108341f981689ece9a0a2d7be4956871264bd146855420"
+metafile = true
+
+[[files]]
+file = "mods/skyboxify.pw.toml"
+hash = "92220492f807d45d81323d19ec4d64623896e194e03b1bf81dbb622df3ceacfa"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "e451730478cd6fe2aa082683304c938b861d6bc2f1103991d0a976cb6662af69"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "f9030ea3c3075d6eb6d236d62d4944bceeaa313917f12176adc1e850097bf127"
+metafile = true
+
+[[files]]
+file = "mods/vmp-fabric.pw.toml"
+hash = "41029187adcc736afe6e6cd9d9361ba41d6f3b616e4e1cf2e6d933b24be81964"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "9b7052ad0823eb69df44b0e110bbc65d3f7a417ee4de24a2ac26da71eb530f86"
+metafile = true
+
+[[files]]
+file = "mods/zconfig.pw.toml"
+hash = "8078347c8e2fd79bbb3e414fd36bc319e2d043f8d3b955c14f430fee0b5d6843"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "7dfd5aa00203788fa3bd3b50dd5b4f464563278c3e9731f6e33183f1b05da574"
+metafile = true
+
+[[files]]
+file = "resourcepacks/chat-reporting-helper.pw.toml"
+hash = "0d35cba755a36d88d62c8ae5c1265e17d545a9c61c36d755ba280502bf2b39a2"
+metafile = true

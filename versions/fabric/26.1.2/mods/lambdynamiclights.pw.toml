@@ -1,13 +1,13 @@
 name = "LambDynamicLights"
-filename = "lambdynamiclights-4.11.2+26.1.2.jar"
+filename = "lambdynamiclights-4.11.3+26.1.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yBW8D80W/versions/USlEyPPR/lambdynamiclights-4.11.2%2B26.1.2.jar"
+url = "https://cdn.modrinth.com/data/yBW8D80W/versions/N0qXWn6w/lambdynamiclights-4.11.3%2B26.1.2.jar"
 hash-format = "sha512"
-hash = "bd9f12a60b04f93420d23af9b3e17fb8c91c705273c0257debb044f9672f1e8bc2367b5941bdc22dc48d6cc4f34e52e483fd0721516077bc056a47dc3da573d4"
+hash = "ae848a426b1ecb8f110dd2a91b983b673ff32222930b996f87904f524a181733d676221a7b5709569d9580e9b2702f919e1d5d526572af2707511b226b1ea36f"
 
 [update]
 [update.modrinth]
 mod-id = "yBW8D80W"
-version = "USlEyPPR"
+version = "N0qXWn6w"

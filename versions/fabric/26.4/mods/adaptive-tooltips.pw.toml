@@ -1,0 +1,13 @@
+name = "Adaptive Tooltips"
+filename = "AdaptiveTooltips-1.4.3+26.4-universal.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wFv8yCxM/versions/USaIbira/AdaptiveTooltips-1.4.3%2B26.4-universal.jar"
+hash-format = "sha512"
+hash = "6fa28a8b06ead009053dd1a6928c129172bdd93bb180455aeb57f57eed1591e0de974fc4d173abe5de3df0b1e6762ff25f7f00c9af503541dcf5e62b6274572b"
+
+[update]
+[update.modrinth]
+mod-id = "wFv8yCxM"
+version = "USaIbira"

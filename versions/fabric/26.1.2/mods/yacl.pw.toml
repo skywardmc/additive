@@ -1,13 +1,13 @@
 name = "YetAnotherConfigLib"
-filename = "yet_another_config_lib_v3-3.9.7+26.1-fabric.jar"
+filename = "yet_another_config_lib_v3-3.9.12+26.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/IODousKT/yet_another_config_lib_v3-3.9.7%2B26.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/FiJU8T5w/yet_another_config_lib_v3-3.9.12%2B26.1-fabric.jar"
 hash-format = "sha512"
-hash = "734a2735521940b23b49cc645c49f8ad760212adb315602daf9cfb3c2f401cdd8a07250dc3e0b7429120a641032f6c8be1e5955d7aec3b07547ca34e7bacd4fa"
+hash = "fe7c4da1be109882b2cfeaf2569f2eda8a6f4903b36a6ac3b5e5974608be920c1e6a570c25fde3cec9514904868a48d91ee5c652768e35bea76c4ab9adfda4d1"
 
 [update]
 [update.modrinth]
 mod-id = "1eAoo2KR"
-version = "IODousKT"
+version = "FiJU8T5w"

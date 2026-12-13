@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "686ad9e687142a11f428dbafe61e1e661fae65d6123f2a22b6519f400405dbab"
+hash = "167e638ae5decf0e1abc0c15ea5f1d0b12576540359a0e67c1fcc457172cb82d"
 
 [[files]]
 file = "config/modpack_defaults/config/cape-provider/config.json"
@@ -38,7 +38,7 @@ hash = "c951505f545e9d7f57ba66201609eac1792469e22fa13efcade818fc8b61cbe2"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "686ad9e687142a11f428dbafe61e1e661fae65d6123f2a22b6519f400405dbab"
+hash = "167e638ae5decf0e1abc0c15ea5f1d0b12576540359a0e67c1fcc457172cb82d"
 
 [[files]]
 file = "config/modpack_defaults/config/lambdabettergrass.toml"
@@ -75,12 +75,12 @@ metafile = true
 
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
-hash = "fd430152760c23fa43649e1bd104f103a8896109432a26c6392ed8a7cbe82662"
+hash = "3cfa0a5b3fe49bdc960c3389ee311699f52bf54cae8bce211ab624b240b812fd"
 metafile = true
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
-hash = "0c615d15fa44b5f4511383f35f4f814a24abc3a3a1d9af9c1bb516be7962010d"
+hash = "79fc07f08a2f2defd5a410910259467ba9cf824c4d564b043df12cdfdea80474"
 metafile = true
 
 [[files]]
@@ -90,7 +90,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "2f528064285af8c6da4aaa18913c40acaf8992110754196bf8cc77ef75a32c23"
+hash = "068c6bfc76c04d805c786a6e94ee18922cd66a5cb3509347c3870090ec1fb831"
 metafile = true
 
 [[files]]
@@ -105,12 +105,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "1b8f4603e81c48badce4a9321dea87bdeb9d3b5a2f0be566139d087afad73a47"
+hash = "a197a2dc8c59a17f6ab1442c797d67bfe4e5e7ff63279f9ad89eac1c2be283b7"
 metafile = true
 
 [[files]]
 file = "mods/configmanager.pw.toml"
-hash = "a87be91439cbbc4dff2db63b9efe0e6d1e054eb0e89c5e5c647d6f6f4152b35a"
+hash = "82c7717c373f3f9a54dbba8550491a5f81d7bc9b1d7e169ee41d1ca4142d8999"
 metafile = true
 
 [[files]]
@@ -120,7 +120,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlify.pw.toml"
-hash = "a185f38f942f151497cffe91d0bdcfcec309ec5e4e301ed0f92e356cb24546da"
+hash = "392af0f7d86e1a3caeb152bede35f8ac2ba8efebb19afe651ac2a20cd86a92ad"
 metafile = true
 
 [[files]]
@@ -130,12 +130,12 @@ metafile = true
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
-hash = "0ce45d33b7d9469f5fba9047a34daaee2d36ace08b4652ba1e32bb3e8c436d71"
+hash = "eda1d045482f2f78dc45b0471bf4960411328e78e97c8e8604679a68c93e1d79"
 metafile = true
 
 [[files]]
 file = "mods/cull-fewer-leaves.pw.toml"
-hash = "48b7006d6efb70e924d404d2c598b66f178ba04d04350172915bb7a41ecca9b1"
+hash = "3e1b5ba96b47c57dc2680da0fb42f86bc19b829e9337c1b3e9006902aca0f4c5"
 metafile = true
 
 [[files]]
@@ -145,7 +145,7 @@ metafile = true
 
 [[files]]
 file = "mods/e4mc.pw.toml"
-hash = "e2c435e1f40d3b0a5999d78f6e0359d185c601bfa0ef414550c80d47a1096f8a"
+hash = "7a9916d02fd1da89ea50b6d7f45c3d1985eb4d273ebf01e44da6327b9d35cf4b"
 metafile = true
 
 [[files]]
@@ -155,17 +155,17 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "48564ce1da5ec5b99f91f17a61e9c4268780fceaf932558f6dc18b8dd626ed1e"
+hash = "b4e776b9f07dcc0efbe6768bc303fa79d47e99fb93bd4b342b2e3243efb48c16"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "07407ff3c162907f7df7d1b95bbdefd883a27ce986085526d46ae3163f2cacfa"
+hash = "d6bc0307108087bfd04789c2e6dbb91e5853b17fa7c66db4c48878c2f51ce38c"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "b05e931319716d77b1baa428ceb56ba8ef25c00d36ae60deb2b9732c6eb64d4e"
+hash = "ea4a1a3cfd006ea73eed2c0cb1d6a161e94335dbceabff8d86dbe0d80fa51cf7"
 metafile = true
 
 [[files]]
@@ -175,12 +175,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "46c13077e518b312d993a6853c3cd046b724cfc48664481ec0b651ed308aa292"
+hash = "51cde927440dec33cf1606b1bf6280b528b6e3232d3a2d85496015cf6d44b076"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "7a7f5673b6e33eebaed00c0c453fc41d11c7474eb320c3ce8736d415fcfe2682"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -190,7 +190,7 @@ metafile = true
 
 [[files]]
 file = "mods/fastserverpings.pw.toml"
-hash = "74d3113f8c185aa690c79fa1b5566b4f1c6da984363b03dab0d34e7cc4146176"
+hash = "2f9699d20820f56c69d9950e65f6d4b8939b6e1a05926732b983afd0967b89bb"
 metafile = true
 
 [[files]]
@@ -200,7 +200,7 @@ metafile = true
 
 [[files]]
 file = "mods/fzzy-config.pw.toml"
-hash = "de954e56216772900768426c541731ec91d0c7bd1c5037ad2f6cc5552f87c635"
+hash = "4bf67b07b8a2f4f56689900cb85f645fe15130aba819e79d9e9b3ef651a1d2e6"
 metafile = true
 
 [[files]]
@@ -215,7 +215,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "84a36110de4f0f7c1b6fd2596ebd24b49ec5b96827004537105f769d190a95b8"
+hash = "130ace54bec945935d8a778f980821a07930a7d70103afdce6a75385abf37636"
 metafile = true
 
 [[files]]
@@ -230,12 +230,12 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
-hash = "5681ea84968d6cb38f0bf7f6737a0f1f01632ff5212e2501892772d2c3f1778c"
+hash = "652cb308e69e20ba366e1e0f56a13b7174186bb73a9d4e01bc140b2f5652a06d"
 metafile = true
 
 [[files]]
 file = "mods/language-reload.pw.toml"
-hash = "2c7f4e5909fe14046115f1ec3427865580f4e10eb1b433b3ce9e805ac95aeff9"
+hash = "51e10fa5980d68dfd667b9aab33fbd81e681082438c18eeec225c699436bd9e2"
 metafile = true
 
 [[files]]
@@ -255,17 +255,17 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "cb4b411882267dfba9ab18f33d3fa69f3f4a545e996411000a3ed6315f3b8452"
+hash = "90f523ea100fd1eebaebc2a63af609fee009d8382a86f9964c83ff3e2144bdc7"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
+hash = "c0c309e2a5c0c1db7d15f85dbe60cea7e850838be9c92b49239ae67461035760"
 metafile = true
 
 [[files]]
 file = "mods/optigui.pw.toml"
-hash = "460aa9c8aaed3845f1c4f31e997991bcc92fafe4d5c25f79255f1e0ddec82eac"
+hash = "4266c458e024c6f836a6379cf3e9ed57bad057d77e58adf4288e789dd144fbce"
 metafile = true
 
 [[files]]
@@ -275,7 +275,7 @@ metafile = true
 
 [[files]]
 file = "mods/polytone.pw.toml"
-hash = "a26106c146ad6232cc7bfcb7646af79e67ad3e12e02ad808bb49c32a857b49cf"
+hash = "fcf8eed3a08503b1363c9a678ef1530e4c24ac7e21d752ac6125fba8cbf57892"
 metafile = true
 
 [[files]]
@@ -285,7 +285,12 @@ metafile = true
 
 [[files]]
 file = "mods/quick-pack.pw.toml"
-hash = "84d0ed7dc29a4796478452396519d3c38b30bb216f725f2b9d1f3ca708e40d69"
+hash = "ca68ab309e05f8f756cbbf31c62818ff2ff32c6f8264fd73561d7912a870e6de"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "6ff83a29c7fa9027131c91c6f68bb6601c97a32650967c52e5d6d04a98d47c3a"
 metafile = true
 
 [[files]]
@@ -310,22 +315,22 @@ metafile = true
 
 [[files]]
 file = "mods/skyboxify.pw.toml"
-hash = "0b33e811df268e652c1bccba8c120e1ec4daec7c80709829a08a3e993d362f61"
+hash = "5c503bc0687869a5d15822e18494c52b3d9d68ccac2ced02a92c0a77a2325367"
 metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "734a061544bad93b004eb110f67de8e99651f2a0d97533101ce44dbe66b2b619"
+hash = "97cbbda1060a1b6833b068a1e80613b4cd28a88032a39922a2b2fe869fe552d1"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ee002e5d6ad62150afe62bf8a6f254f56630e2ae9d414131f89cf2676664a493"
+hash = "a923cc3e5d0e727b649554afbc8fa2390d398ca7aad3598d763c9ea63cf366a4"
 metafile = true
 
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
-hash = "0a492579cdfcaa2033d698315ce3b9c1959b10841e38e1a0bb874a9e648838f1"
+hash = "38146f9f9a2df597ff4e6088cf27714b01411df674d65653e3d0bd640421baca"
 metafile = true
 
 [[files]]
@@ -335,7 +340,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "1fc297acc5d335d470bb51becb3ebe8ab24e699157268d10e3ae6704b8427539"
+hash = "b91bc14933e84903464bd487972d8bac74ac3205e5a4cb81c0497527e2e47fa8"
 metafile = true
 
 [[files]]
@@ -345,15 +350,15 @@ metafile = true
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "0569928f0e8f6423ee586ca85088e64aa5a2537afa6fab9d503305f87444fef4"
+hash = "da789b80a4f137dae245fa85be49f66620fd72af1eb9c028f468aa6b09f4f43d"
 metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "0951dccbae6fe19849006c10fa3c6d7e20bbb78a3e75be5fb2b15006fd0a675e"
+hash = "93be59edfea234f5865861feecdd22ada62a8ff0d570deee54ebc86cc7f983b0"
 metafile = true
 
 [[files]]
 file = "resourcepacks/chat-reporting-helper.pw.toml"
-hash = "ac584cf51fde6553df96f977450bf6dddf5495cb788f65f8594f6b3b00d7071f"
+hash = "0d35cba755a36d88d62c8ae5c1265e17d545a9c61c36d755ba280502bf2b39a2"
 metafile = true
