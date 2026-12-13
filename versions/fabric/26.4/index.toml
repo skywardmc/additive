@@ -72,10 +72,6 @@ file = "mods/c2me-fabric.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/calcmod.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/cape-provider.pw.toml"
 metafile = true
 
@@ -112,14 +108,6 @@ file = "mods/dynamic-fps.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/e4mc.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/ears.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/entity-model-features.pw.toml"
 metafile = true
 
@@ -141,10 +129,6 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/fastquit.pw.toml"
 metafile = true
 
 [[files]]
@@ -184,10 +168,6 @@ file = "mods/lambdynamiclights.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/language-reload.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/lithium.pw.toml"
 metafile = true
 
@@ -204,19 +184,7 @@ file = "mods/modmenu.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/optigui.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/particle-core.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/polytone.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/puzzle.pw.toml"
 metafile = true
 
 [[files]]
@@ -269,18 +237,6 @@ metafile = true
 
 [[files]]
 file = "mods/zconfig.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/zfastnoise.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/zfastsurface.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/zmaterial-rule-compiler.pw.toml"
 metafile = true
 
 [[files]]
