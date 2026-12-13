@@ -100,6 +100,10 @@ file = "mods/crash-assistant.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/cull-fewer-leaves.pw.toml"
 metafile = true
 
@@ -180,6 +184,10 @@ file = "mods/lambdynamiclights.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/language-reload.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 metafile = true
 
@@ -201,6 +209,10 @@ metafile = true
 
 [[files]]
 file = "mods/particle-core.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/polytone.pw.toml"
 metafile = true
 
 [[files]]
