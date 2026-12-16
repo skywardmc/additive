@@ -1,13 +1,13 @@
 name = "Fast Noise"
-filename = "zfastnoise-1.1.1+26.3.jar"
+filename = "zfastnoise-1.1.3+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OnlVIpq5/versions/cCGI5KLE/zfastnoise-1.1.1%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/OnlVIpq5/versions/spz6mS8r/zfastnoise-1.1.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "81e9e2063fac33293b14701b7c72b922febda5eaf5c7c631ab9f588c96ba835df7dfd14dcac6763f414e83366c72445fdfae4d74ba7f7a9b73707446a264c87f"
+hash = "5c92f6b9f8683e443439db672455ea5be5044eef725f156b4c5e1b73c4cd955271abe96baed8c32b0d1a74cd96072ae74777cf8e498862aa322a47aa8d3ff722"
 
 [update]
 [update.modrinth]
 mod-id = "OnlVIpq5"
-version = "cCGI5KLE"
+version = "spz6mS8r"

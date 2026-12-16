@@ -1,0 +1,13 @@
+name = "Particle Core"
+filename = "particle_core-0.3.3+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/RSeLon5O/versions/f2pDMBas/particle_core-0.3.3%2B26.4.jar"
+hash-format = "sha512"
+hash = "92f89afe39d37a71581a1dcbfa70e329e691cc3992f7ac62d3e0b32230a3baae84a29001a4ccdca14f3e1e06efca2610927595040c794f4def1933107e4e0fb0"
+
+[update]
+[update.modrinth]
+mod-id = "RSeLon5O"
+version = "f2pDMBas"

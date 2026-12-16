@@ -1,0 +1,13 @@
+name = "Fzzy Config"
+filename = "fzzy_config-0.7.7+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hYykXjDp/versions/y3gu5Fw4/fzzy_config-0.7.7%2B26.4.jar"
+hash-format = "sha512"
+hash = "e4a0ca02fd66e6d6dd7b3ca518616fb3cf1bb2853d1d05b0d5af54ba05e90ea026947bb85da9017b2e078943ce0a39e2cf2574d48a7a2348f14d46f39ab6f0ef"
+
+[update]
+[update.modrinth]
+mod-id = "hYykXjDp"
+version = "y3gu5Fw4"

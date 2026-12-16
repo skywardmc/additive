@@ -1,6 +1,6 @@
 name = "BasicCraft"
 author = "MisileLab"
-version = "26.5.1+mc26.2.fabric"
+version = "26.6.0+mc26.2.fabric"
 pack-format = "packwiz:1.1.0"
 
 [index]
@@ -8,7 +8,7 @@ file = "index.toml"
 hash-format = "sha256"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "26.2"
 
 [options]

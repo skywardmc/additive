@@ -1,13 +1,13 @@
 name = "Ok Zoomer - It's Zoom!"
-filename = "ok_zoomer-18.0.0-beta.2.jar"
+filename = "ok_zoomer-18.0.0-beta.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/aXf2OSFU/versions/fPHmG5Wc/ok_zoomer-18.0.0-beta.2.jar"
+url = "https://cdn.modrinth.com/data/aXf2OSFU/versions/BeDXLh3L/ok_zoomer-18.0.0-beta.4.jar"
 hash-format = "sha512"
-hash = "0f908520a84debb1db17e5695d6776877578f19667c3713f59c2f5a65d0606eab7d731174d1991ab4be963c46d6a0fb8a32d6692611ba19287116073719f1942"
+hash = "83b4cdf6293468bdc13d8998c4a3c0e9269f97c8754791018ec68c9391c3a9703adc6babd61d46368485e26fc1c7db49bc29b1384d75748092635fa0e44b7fd8"
 
 [update]
 [update.modrinth]
 mod-id = "aXf2OSFU"
-version = "fPHmG5Wc"
+version = "BeDXLh3L"

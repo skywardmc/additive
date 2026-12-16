@@ -1,13 +1,13 @@
 name = "Zoomify"
-filename = "zoomify-2.16.3+26.2.jar"
+filename = "zoomify-2.17.2+mc26.2-universal.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/2Qr8jSFc/zoomify-2.16.3%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/2G1MPaaj/zoomify-2.17.2%2Bmc26.2-universal.jar"
 hash-format = "sha512"
-hash = "0bd57f133d3bc6d82703733d73596a530b5ddb709a837b4741fae64ebafbefdad08df133ab386a246f1632add635bf4047fa5ec59c804e4feed57808fe336365"
+hash = "05229670a0b301924b45b0f8ad4e3a7bbbbd9147c04ca225decd0d75ed4e85411dde622972b0ba8fe879333f252c61a3dd88d78ba757e7434b2b2d89724422e0"
 
 [update]
 [update.modrinth]
 mod-id = "w7ThoJFB"
-version = "2Qr8jSFc"
+version = "2G1MPaaj"

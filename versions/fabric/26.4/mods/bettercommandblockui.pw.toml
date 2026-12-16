@@ -1,0 +1,13 @@
+name = "Better Command Block UI"
+filename = "BetterCommandBlockUI-0.5.5-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8iQcgjQ2/versions/9EDrnWxB/BetterCommandBlockUI-0.5.5-26.4.jar"
+hash-format = "sha512"
+hash = "c480793c2f0110ca4e84e46a0f148c1a731aa9fb868ba0ff315ad2056b02d656112de514633d062f8ef4b6d7d42382ac07d6946eb4681b7d8f7530b213ab3867"
+
+[update]
+[update.modrinth]
+mod-id = "8iQcgjQ2"
+version = "9EDrnWxB"

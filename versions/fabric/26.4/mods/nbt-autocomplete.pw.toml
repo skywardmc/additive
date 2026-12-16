@@ -1,0 +1,13 @@
+name = "NBT Autocomplete"
+filename = "NBTac-FABRIC-26.4-2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/UR0ocuEt/versions/XgwNNyXi/NBTac-FABRIC-26.4-2.1.jar"
+hash-format = "sha512"
+hash = "d546fb5592ef1c5cb56a34a451df43f795037a053c955c01e484426208a2fe32acfbb54cb889773d2dffb0008b8cd090d52062b6e4b1ffe7ed4699ee7931af93"
+
+[update]
+[update.modrinth]
+mod-id = "UR0ocuEt"
+version = "XgwNNyXi"

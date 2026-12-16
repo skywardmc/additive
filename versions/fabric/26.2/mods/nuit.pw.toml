@@ -1,13 +1,13 @@
 name = "Nuit"
-filename = "nuit-fabric-1.0.0-beta.6+mc26.2.jar"
+filename = "nuit-fabric-1.0.0+mc26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YBz7DOs8/versions/fmjx2lut/nuit-fabric-1.0.0-beta.6%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/YBz7DOs8/versions/khLul6uW/nuit-fabric-1.0.0%2Bmc26.2.jar"
 hash-format = "sha512"
-hash = "6d5be0c965d4bc0646667f2edd44832937850616ea862778d5ae70b1ec9deea868329650f97d0e36e93f8942255352f8fe87a3d0c76f3ca4dbdcfac2053b9fa3"
+hash = "6498e49f8a292aecd3fb8b501d99611e0d64a142acaf0dcb99e9e36638adfa8a9f12fbe82ae38a45c4f3fdb60f58d1fe5cf4811be4fd0476a83af32f263812b8"
 
 [update]
 [update.modrinth]
 mod-id = "YBz7DOs8"
-version = "fmjx2lut"
+version = "khLul6uW"

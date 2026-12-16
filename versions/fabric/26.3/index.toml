@@ -67,6 +67,10 @@ file = "mods/appleskin.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/asynclogger.pw.toml"
 metafile = true
 
@@ -76,6 +80,10 @@ metafile = true
 
 [[files]]
 file = "mods/better-highlighting.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/bettercommandblockui.pw.toml"
 metafile = true
 
 [[files]]
@@ -108,6 +116,10 @@ metafile = true
 
 [[files]]
 file = "mods/crash-assistant.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
 metafile = true
 
 [[files]]
@@ -167,6 +179,10 @@ file = "mods/fzzy-config.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/gamma-utils.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 metafile = true
 
@@ -192,6 +208,10 @@ metafile = true
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/language-reload.pw.toml"
 metafile = true
 
 [[files]]
@@ -235,11 +255,19 @@ file = "mods/placeholder-api.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/polytone.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/puzzle.pw.toml"
 metafile = true
 
 [[files]]
 file = "mods/quick-pack.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
 metafile = true
 
 [[files]]

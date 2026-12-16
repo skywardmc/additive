@@ -1,0 +1,13 @@
+name = "Nuit"
+filename = "nuit-fabric-1.0.0+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YBz7DOs8/versions/EIBY5Qn5/nuit-fabric-1.0.0%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "26b0f837a7b0fd5bae26ea25636e1e1071767645213cc6814d43ff77ac6c80861b83bb68c2b702753593b67880023fbc8606af55c717334ac5e8d41f2a2eaf9f"
+
+[update]
+[update.modrinth]
+mod-id = "YBz7DOs8"
+version = "EIBY5Qn5"

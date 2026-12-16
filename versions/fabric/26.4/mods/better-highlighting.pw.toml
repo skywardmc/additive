@@ -1,0 +1,13 @@
+name = "Better Highlighting"
+filename = "better-highlighting-0.3.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/rjsZCeTS/versions/WADUF6OP/better-highlighting-0.3.2.jar"
+hash-format = "sha512"
+hash = "cbf09dba13770ea4d09140a69e81d86aec6238da313cbaa20675c6220d67993cbd6aad1c28591cec2576115b9be9a71a3f482acac8445065c4b409a04578cabd"
+
+[update]
+[update.modrinth]
+mod-id = "rjsZCeTS"
+version = "WADUF6OP"

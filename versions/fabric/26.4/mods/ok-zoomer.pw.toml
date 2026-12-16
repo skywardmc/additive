@@ -1,0 +1,13 @@
+name = "Ok Zoomer - It's Zoom!"
+filename = "ok_zoomer-20.0.0-beta.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aXf2OSFU/versions/L2U9vHX0/ok_zoomer-20.0.0-beta.1.jar"
+hash-format = "sha512"
+hash = "3e356a9d04d26770aa80176bca407edd1aa7f2c26a03feb0afd2fdbe84cb6b305d2dff0211165c074a074257aab39120f9fa1e931cdba2af6f63960eefc56856"
+
+[update]
+[update.modrinth]
+mod-id = "aXf2OSFU"
+version = "L2U9vHX0"
