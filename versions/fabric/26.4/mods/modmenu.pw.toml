@@ -1,13 +1,13 @@
 name = "Mod Menu"
-filename = "modmenu-22.0.0-rc.1.jar"
+filename = "modmenu-22.0.0-rc.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/hlDwy5VJ/modmenu-22.0.0-rc.1.jar"
+url = "https://cdn.modrinth.com/data/mOgUt4GM/versions/YGfRZrvk/modmenu-22.0.0-rc.3.jar"
 hash-format = "sha512"
-hash = "b22f11533868624e29e2d5127e683b8f0bc85f1692b40a18c7830f230bb9e5ae4fbb6f25339eef5ce55f15628fd25f75faf45c4620ead34cb5dc666d57984763"
+hash = "98e752119c77a9bc2ff455edfff0c011ca7de94f3fc3121fb9cd397addb920d5d5196b64cd2d37f9ee87df4fa59a515b80ae58b7aa1a97e63554ce49b36e9db3"
 
 [update]
 [update.modrinth]
 mod-id = "mOgUt4GM"
-version = "hlDwy5VJ"
+version = "YGfRZrvk"

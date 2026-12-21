@@ -1,13 +1,13 @@
 name = "Skyboxify"
-filename = "skyboxify-3.6+26.2-fabric.jar"
+filename = "skyboxify-3.6.1+26.2-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/DWuwk8aA/versions/XjfysEBI/skyboxify-3.6%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/DWuwk8aA/versions/XShh2fPO/skyboxify-3.6.1%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "1192636065c724dc8086b6b9b790e98b7f0c8a1d6f5a4b108544b27835c8f03cf5bfb0c6c6b928703562a0ce32f9e08eb7c0836477c3ef3cd3a8ef402a5893aa"
+hash = "e07d85511e2dfef790ca73bcdc6d3e8d38aa853aaf4ae3f91e9578dd895d9bc4d4220e279c121b11e12347a4eb117878a6a13cdc7a46d719689cef1592ed193a"
 
 [update]
 [update.modrinth]
 mod-id = "DWuwk8aA"
-version = "XjfysEBI"
+version = "XShh2fPO"

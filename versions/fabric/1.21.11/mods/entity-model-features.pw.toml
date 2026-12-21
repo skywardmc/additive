@@ -1,13 +1,13 @@
 name = "[EMF] Entity Model Features"
-filename = "entity_model_features-3.3.16-1.21.11-fabric.jar"
+filename = "entity_model_features-3.3.17-1.21.11-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/GkOTuKXP/entity_model_features-3.3.16-1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/jf3O5VUC/entity_model_features-3.3.17-1.21.11-fabric.jar"
 hash-format = "sha512"
-hash = "ad06c4ee3c65426259132af015621cbfed08ba1a952d60d5db3274fbef6b8f9682e3d885881e5c1e8a08cc872cbf9d3e2a659913891682b29aa9d96348bab64a"
+hash = "6721bd9541589c041e5168c9ae0e495efa14424b833bfec266276f311f98d2a7cf454c533e2e371c83a6850edfd0d0ffe87ae2d6156a4b3e4006fba0b21a897d"
 
 [update]
 [update.modrinth]
 mod-id = "4I1XuqiY"
-version = "GkOTuKXP"
+version = "jf3O5VUC"
