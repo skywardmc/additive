@@ -1,0 +1,13 @@
+name = "ServerCore"
+filename = "servercore-fabric-1.6.1+26.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4WWQxlQP/versions/GTrHASiT/servercore-fabric-1.6.1%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "f46552f147a8810e3685218d3f1fe16daf6777eda0f2aec490d73823d72165ea931f57c04e896d21f879794fe3f4ffafe058de2a903cb1f4968bc998c01a8c86"
+
+[update]
+[update.modrinth]
+mod-id = "4WWQxlQP"
+version = "GTrHASiT"

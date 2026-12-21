@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-fabric-1.12.5+mc26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YL57xq9U/versions/nBF8yX1c/iris-fabric-1.12.5%2Bmc26.4.1.jar"
+hash-format = "sha512"
+hash = "3b5e22f800751527dc4aec523b63cee8f227de561f191b639a82fc82439a53e3a6bfc3be9388c811511076c61744489e3c9d273c5c954f4ee3c70c81d5c0e0a2"
+
+[update]
+[update.modrinth]
+mod-id = "YL57xq9U"
+version = "nBF8yX1c"

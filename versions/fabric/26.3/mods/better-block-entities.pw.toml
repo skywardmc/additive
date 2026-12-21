@@ -1,13 +1,13 @@
 name = "Better Block Entities"
-filename = "bbe-fabric-1.4.1+mc26.3-mod.jar"
+filename = "bbe-fabric-1.5.0+mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/wORq9rW6/bbe-fabric-1.4.1%2Bmc26.3-mod.jar"
+url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/UeZ5E0WD/bbe-fabric-1.5.0%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "c3b5b92da1b7d1a45fe227dc03555c5a7d6fd722a6a0c7d834a8499205d5451a563f74a9f8bb12b3f0de0a2c7526b4b90cf2f9f3eb71537ef653fafaa30aeb1b"
+hash = "3759a8092dddd5a35ec5bc98827c6e04f1a79ad806804e63f9b6c4437930580bf86bfa251df478329e987195c4a67e9da2235cb8cbe0c22ffae3a2dfb6da3f34"
 
 [update]
 [update.modrinth]
 mod-id = "ONZm0H7Y"
-version = "wORq9rW6"
+version = "UeZ5E0WD"

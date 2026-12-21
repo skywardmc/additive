@@ -1,13 +1,13 @@
 name = "MacOS Input Fixes"
-filename = "macos-input-fixes-1.13.jar"
+filename = "macos-input-fixes-1.17.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/x9BrsVME/versions/Bejy0PdE/macos-input-fixes-1.13.jar"
+url = "https://cdn.modrinth.com/data/x9BrsVME/versions/wW5NeSuJ/macos-input-fixes-1.17.jar"
 hash-format = "sha512"
-hash = "8f6fa5310c8793e926459bb1bc1de598bb03e9b02115e3ccdd71e406000490171653edc43fe43352f1fab8b097bdc6a7c3cab178bc79c9a4be5bcdf45e292cd9"
+hash = "e17fb0d63f6f2a1574207670bc09f0a53e54b21db881f83ff5aec59a28c5fc2ad0136a39495a00ce5ea195806e5c70f2398b195054b7fe43af12d4b6ec71283a"
 
 [update]
 [update.modrinth]
 mod-id = "x9BrsVME"
-version = "Bejy0PdE"
+version = "wW5NeSuJ"

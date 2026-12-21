@@ -1,13 +1,13 @@
 name = "Structure Layout Optimizer"
-filename = "structure_layout_optimizer-1.1.5+26.3-fabric.jar"
+filename = "structure_layout_optimizer-1.1.7+26.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/TNDMLvM0/structure_layout_optimizer-1.1.5%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/NDJh4Dwl/structure_layout_optimizer-1.1.7%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "e7a10a7558061aa42dd34543d4278eb9d8dceb08e86d23a369fbc37cae0bfa0e234ef2d195a699b446d1f0373dad2ba013e0986d8e9d43daaa53035ca5350400"
+hash = "2fd064667472284752bc9dde51dae817792064e795346b779cac356642faf3e59bfe887b508124dd3272aaff8acbf6f540c30185c4ab4d26bdabc00be144af7a"
 
 [update]
 [update.modrinth]
 mod-id = "ayPU0OHc"
-version = "TNDMLvM0"
+version = "NDJh4Dwl"
