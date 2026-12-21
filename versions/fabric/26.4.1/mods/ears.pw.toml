@@ -1,0 +1,13 @@
+name = "Ears"
+filename = "ears-kelvin-2.2.1-d.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mfzaZK3Z/versions/2KWSrKBe/ears-kelvin-2.2.1-d.jar"
+hash-format = "sha512"
+hash = "a1ff9ad5a2e0e2a101a03c54413e58be790239dd65fc0ceb3d8388789b27be81ebc5f857a1a8fe63c45ab445a149e6c074ba28dfe8b8871f18413dfcd92c5b03"
+
+[update]
+[update.modrinth]
+mod-id = "mfzaZK3Z"
+version = "2KWSrKBe"
